@@ -6,6 +6,12 @@ import (
 	"time"
 )
 
+const (
+	StatusTodo       = "todo"
+	StatusInProgress = "in-progress"
+	StatusDone       = "done"
+)
+
 type Task struct {
 	ID          int       `json:"id"`
 	Description string    `json:"description"`
